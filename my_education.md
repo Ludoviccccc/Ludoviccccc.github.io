@@ -4,7 +4,7 @@ description: Read about my education
 permalink: /my_education/
 ---
 
-* 2022 – 2024 Faculté des sciences et ingénierie de Sorbonne Université, Paris
+* 2023 – 2024 Faculté des sciences et ingénierie de Sorbonne Université, Paris
 First and second year of master’s Degree – Modeling and Simulation in Hydrodynamics (M1 MF2A & M2 MSH, with honors.)
 * 2021 – 2022 Université Paris Cité, Paris
 Second year of master’s Degree – Random Modeling Data Science (M2 MO, applied mathematics degree.)
