@@ -16,23 +16,18 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ## French National Institute for Research in Digital Science and Technology - R&D machine learning engineer
 * From the 1st of February 2025 to the 30st of November 2026. [Flowers AI & CogSci Lab](https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science). Inria Center at the University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
-* Implemented algorithms produce more diverse dataset of interference than steady sampling distributions.
 
 * [read slides](presentation_interference_project.pdf){:target="_blank"} about some of my recent approaches.
 
 * Previous work on arxiv: *[Application of curiosity driven exploration methods for hardware interference identification Ludovic Matar, Clement Moulin-Frier, Pierre-Yves Oudeyer](https://arxiv.org/abs/2609.08729)*
 
-* Monitoring a 6 months end-of-study internship for extending the open source library [adtool](https://github.com/flowersteam/adtool). [Read slides](adtool_pres.pdf). From the 1st of April to the 30th of September 2026.
+* I mentored a 6 months end-of-study internship for extending the open source library [adtool](https://github.com/flowersteam/adtool). [Read slides](adtool_pres.pdf). From the 1st of April to the 30th of September 2026.
 
 
 * Description: 
 My research activity throughout my past position allowed me to work on algorithms for exploring complex system behaviors, and more precisely, on how to build maps from outcomes to causes. For context, in critical real-time systems, the shift to multi-core architectures introduces complexities known as inter-core interference. Sources of interference are hard to predict, as their occurrence depends on input programs, and  arises from complex non-linear interactions between a large number of components that cannot be predicted. 
-
 I developed a diversity-search method to explore a simulated embedded architecture. It implements an agent that self-generates representations of interference as goals and infers program pairs to achieve them.
-
-
 Consequently, diversity-search could successfully uncover the space of possible interferences and achieve broader behavioral coverage within a limited experimental budget, compared to traditional pseudo-random program generation methods. I provided guidance for identifying the components that caused them based on statistics of the database obtained from the method.
-
 The designed sampling distribution within the algorithm architecture called *Intrinsically goal exploration process (imgep)* allows the discovery of many more distinct interference behaviors than steady sampling distributions. On the top line, the example run illustration shows that imgep finds many more interference than every other sampling distribution.
 
 <img src="images/resource_combinations.png" alt="resource_combinations" width="300"/> |  <img src="images/stats_behaviors.png" alt="stats_behaviors_evolution" width="800"/>
