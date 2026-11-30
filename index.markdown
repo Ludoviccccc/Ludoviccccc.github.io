@@ -1,8 +1,5 @@
-Ludovic Matar
----
 
-
-Hi, I am Ludovic Matar. I graduated from a MSc in applied mathematics specialized in statistics, probability and computer science (2022). I also graduated from an MSc in fluid mechanics (2024).
+I graduated from a MSc in applied mathematics specialized in statistics, probability and computer science (2022). I also graduated from an MSc in fluid mechanics (2024).
 
 I was previously working as a Research and Development Machine Learning Engineer in Flowers AI & CogSci Lab at the French National Institute for Research in Digital Science and Technology (Inria).
 I would aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and informatics, and that favors healthcare, climate or the development of sustainable technologies.
@@ -11,9 +8,8 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
 # Work Experiences
 
-<img align="left" src="inria.png"  height="16"/>
 ## French National Institute for Research in Digital Science and Technology - R&D machine learning engineer
-* From the 1st of February 2025 to the 30st of November 2026. [Flowers AI & CogSci Lab](https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science). Inria Center at the University of Bordeaux, France
+### Feb 2025 - Nov 2026. [Flowers AI & CogSci Lab](https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science). Inria Center at the University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
 
 * [read slides](presentation_interference_project.pdf){:target="_blank"} about some of my recent approaches.
@@ -37,9 +33,9 @@ The designed sampling distribution within the algorithm architecture called *Int
 <br/>
 <br/>
 
-<img align="left" src="cea.svg"  height="32"/>
 ## French Alternative Energies and Atomic Energy Commission - Research Intern
-* From March to August 2024 - Laboratory of Artificial Intelligence and Data Science. Saclay, Île-de-France, France
+### March - August 2024 - Laboratory of Artificial Intelligence and Data Science. Saclay, Île-de-France, France
+<img class="side-illustration side-illustration--left" src="images/boiling_crisis.png" alt="Trajectory of a shadowgraphy video in the autoencoder's two-dimensional latent space" width="1000"/>
 * I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis.
 * Works provided research tools for the Laboratory of Modeling and Simulation in Fluid Mechanics (CEA).
 * Computer vision methods were used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics by symbolic regression approaches. I used architectures such as CNNs, RNNs combined with autoencoders.
@@ -54,18 +50,16 @@ The designed sampling distribution within the algorithm architecture called *Int
 
 * Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network
 
-<img src="images/boiling_crisis.png" alt="boiling_crisis" width="500"/>
 
 <br/>
 <br/>
-<img align="left" src="renault.png"  height="32"/>
 ## Renault SAS - Research Intern
-<img src="images/Back_field.png" alt="Back_field" width="300"/>
-<img src="images/Profile_fields.png" alt="Profile_fields" width="300"/>
+### May - September 2023. Guyancourt, Île-de-France, France
+<img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
+<img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="300"/>
 
 One visualizes the rear of a simulated flow behind a car. The adimensionned pressure field is approximated by the first mode of a Proper orthogonal decomposition.
 
-* From May to September 2023. Guyancourt, Île-de-France, France
 * Model reduction is a highly discussed topic in the industry. The research internship proposed to develop statistical methods for predicting Cx, in order to simplify calculations. It is a matter of obtaining simpler predictive algorithms, which are less time-consuming and sometimes more robust.
 For a given shape modification, we want to predict the aerodynamic drag coefficient of vehicles. Drag is the force that opposes the movement of a vehicle as it moves; it is due to the friction of fluid particles in the air. The coefficient Cx is commonly used in the automotive industry for performance and consumption benefits.
 My contribution was the study of dimensionality reduction techniques for obtaining a reduced space when exploiting CFD data and help to synthesis a linear algebra based solution involving optimal transport.
