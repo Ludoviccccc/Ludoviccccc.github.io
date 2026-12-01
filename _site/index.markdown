@@ -2,7 +2,7 @@
 I graduated from a MSc in applied mathematics specialized in statistics, probability and computer science (2022). I also graduated from an MSc in fluid mechanics (2024).
 
 I was previously working as a Research and Development Machine Learning Engineer in Flowers AI & CogSci Lab at the French National Institute for Research in Digital Science and Technology (Inria).
-I would aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and informatics, and that favors healthcare, climate or the development of sustainable technologies.
+I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and informatics, and that favors healthcare, climate or the development of sustainable technologies.
 
 Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
@@ -41,7 +41,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 * Computer vision methods were used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics by symbolic regression approaches. I used architectures such as CNNs, RNNs combined with autoencoders.
 
 
-* [read a summary](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
+* [read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
 
 * [read slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
 
