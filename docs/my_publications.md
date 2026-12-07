@@ -1,3 +1,6 @@
+---
+icon: lucide/book
+---
 # List of publications
 * On review: Diversity Search for Automated Discovery and Mapping of Program Interferences on a Multicore Processor, Ludovic Matar, Clement Moulin-Frier, Arthur Macdonald, Christophe Marabotto, Eric Jenn, Pierre Yves-Oudeyer, 2026
 

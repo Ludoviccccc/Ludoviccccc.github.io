@@ -1,7 +1,5 @@
 ---
-title: My hobbies and interests
-description: Read about what I appreciate in life
-permalink: /my_interests/
+icon: lucide/heart
 ---
 I am a fan of classical music, and I try to experience it as much as I can by going to philharmonic concerts, and by practicing the piano, although I am far from being a professional. I feel grateful for having the opportunity to listen to famous orchestras from multiple big cities.
 
