@@ -11,7 +11,9 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
 :fontawesome-brands-linkedin:{ .linkedin}: [linkedin.com/in/ludovicmatar](https://linkedin.com/in/ludovicmatar)
 # Work Experiences
-
+<h2> <img src="inria.png"
+  width="50"
+  style="float:left;"></h2>
 ## French National Institute for Research in Digital Science and Technology - R&D machine learning engineer
 ### Feb 2025 - Nov 2026. Flowers AI & CogSci Lab. Inria Center at the University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
@@ -37,6 +39,9 @@ The designed sampling distribution within the algorithm architecture called *Int
 <br/>
 <br/>
 
+<h2> <img src="cea.svg"
+  width="50"
+  style="float:left;"></h2>
 ## French Alternative Energies and Atomic Energy Commission - Research Intern
 ### March - August 2024 - Laboratory of Artificial Intelligence and Data Science. Saclay, Île-de-France, France
 <img class="side-illustration side-illustration--left" src="images/boiling_crisis.png" alt="Trajectory of a shadowgraphy video in the autoencoder's two-dimensional latent space" width="1000"/>
@@ -58,6 +63,9 @@ The designed sampling distribution within the algorithm architecture called *Int
 
 <br/>
 <br/>
+<h2> <img src="renault.png"
+  width="50"
+  style="float:left;"></h2>
 ## Renault SAS - Research Intern
 ### May - September 2023. Guyancourt, Île-de-France, France
 <img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
