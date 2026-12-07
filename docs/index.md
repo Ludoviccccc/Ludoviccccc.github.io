@@ -9,6 +9,7 @@ I aspire to work on inter-disciplinary research projects involving computer scie
 
 Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
+:fontawesome-brands-linkedin:{ .linkedin}: [linkedin.com/in/ludovicmatar](https://linkedin.com/in/ludovicmatar)
 # Work Experiences
 
 ## French National Institute for Research in Digital Science and Technology - R&D machine learning engineer

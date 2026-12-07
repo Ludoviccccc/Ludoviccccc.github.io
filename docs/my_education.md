@@ -1,7 +1,5 @@
 ---
-title: My education
-description: Read about my education
-permalink: /my_education/
+icon: lucide/graduation-cap
 ---
 
 * 2023 – 2024 Sorbonne Université. Master’s Degree – Modeling and Simulation in Hydrodynamics (M2 MSH, with honors.)

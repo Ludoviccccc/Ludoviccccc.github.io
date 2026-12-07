@@ -1,6 +1,6 @@
 [project]
 site_url = "https://ludoviccccc.github.io"
-site_name = "Ludovic Matar's Personal page"
+site_name = "Ludovic Matar's personal page"
 # site_description = "Your project description"
 # site_author = "Your name"
 
@@ -17,7 +17,7 @@ nav = [
   { "My interests" = "my_interests.md" },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
