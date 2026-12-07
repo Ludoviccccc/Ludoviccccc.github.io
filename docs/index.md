@@ -2,7 +2,7 @@
 icon: lucide/rocket
 ---
 # Introduction
-I graduated from a MSc in applied mathematics specialized in statistics, probability and computer science (2022). I also graduated from an MSc in fluid mechanics (2024).
+I graduated from an MSc in applied mathematics specialized in statistics, probability and computer science (2022). I also graduated from an MSc in fluid mechanics (2024).
 
 I was previously working as a Research and Development Machine Learning Engineer in [Flowers AI & CogSci Lab](https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science) at the French National Institute for Research in Digital Science and Technology (Inria).
 I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and informatics, and that favors healthcare, climate or the development of sustainable technologies.
