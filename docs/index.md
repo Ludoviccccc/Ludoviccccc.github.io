@@ -18,7 +18,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ### Feb 2025 - Nov 2026. Flowers AI & CogSci Lab. Inria Center at the University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
 
-* [read slides](presentation_interference_project.pdf){:target="_blank"} about as recent approach.
+* [read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
 * Previous work on arxiv: *[Application of curiosity driven exploration methods for hardware interference identification Ludovic Matar, Clement Moulin-Frier, Pierre-Yves Oudeyer](https://arxiv.org/abs/2609.08729)*
 
@@ -71,7 +71,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 <img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
 <img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="300"/>
 
-One visualizes the rear of a simulated flow behind a car. The adimensionned pressure field is approximated by the first mode of a Proper orthogonal decomposition.
+One visualizes a simulated flow behind a car. The adimensionned pressure field is approximated by the first mode of a Proper orthogonal decomposition.
 
 * Model reduction is a highly discussed topic in the industry. The research internship proposed to develop statistical methods for predicting Cx, in order to simplify calculations. It is a matter of obtaining simpler predictive algorithms, which are less time-consuming and sometimes more robust.
 For a given shape modification, we want to predict the aerodynamic drag coefficient of vehicles. Drag is the force that opposes the movement of a vehicle as it moves; it is due to the friction of fluid particles in the air. The coefficient Cx is commonly used in the automotive industry for performance and consumption benefits.
