@@ -20,8 +20,6 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
 * [read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
-* Previous work on arxiv: *[Application of curiosity driven exploration methods for hardware interference identification Ludovic Matar, Clement Moulin-Frier, Pierre-Yves Oudeyer](https://arxiv.org/abs/2609.08729)*
-
 * I mentored a 6 months end-of-study internship for extending the open source library [adtool](https://github.com/flowersteam/adtool). [Read slides](adtool_pres.pdf). From the 1st of April to the 30th of September 2026.
 
 
@@ -45,20 +43,16 @@ The designed sampling distribution within the algorithm architecture called *Int
 ## French Alternative Energies and Atomic Energy Commission - Research Intern
 ### March - August 2024 - Laboratory of Artificial Intelligence and Data Science. Saclay, Île-de-France, France
 <img class="side-illustration side-illustration--left" src="images/boiling_crisis.png" alt="Trajectory of a shadowgraphy video in the autoencoder's two-dimensional latent space" width="1000"/>
+Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network.
 
-* I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis.
-* Works provided research tools for the Laboratory of Modeling and Simulation in Fluid Mechanics (CEA).
-* Computer vision methods were used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics by symbolic regression approaches. I used architectures such as CNNs, RNNs combined with autoencoders.
-
+* I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis. The method built upon computer vision and a symbolic regression approach was used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics between fields such as heat flux and temperature. 
+* Works provided tools for the a PhD project in the Laboratory of Modeling and Simulation in Fluid Mechanics (CEA) and were used to synthetize an abstract for the 12th International Conference on Multiphase flow. 
 
 * [read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
 
 * [read my defense slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
 
-* My works were used to synthesis an abstract for the 12th International Conference on Multiphase flow :
-* [Boiling phenomena analysis using machine learning. Elie Roumet, Ludovic Matar, Raksmy Nop, Geoffrey Daniel, Clément Gauchy, Nicolas Dorville, Marie-Christine Duluc](https://cea.hal.science/cea-05283483v1)
 
-* Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network
 
 
 <br/>
