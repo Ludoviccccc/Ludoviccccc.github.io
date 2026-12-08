@@ -53,7 +53,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 
 * [read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
 
-* [read slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
+* [read my defense slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
 
 * My works were used to synthesis an abstract for the 12th International Conference on Multiphase flow :
 * [Boiling phenomena analysis using machine learning. Elie Roumet, Ludovic Matar, Raksmy Nop, Geoffrey Daniel, Clément Gauchy, Nicolas Dorville, Marie-Christine Duluc](https://cea.hal.science/cea-05283483v1)
@@ -77,6 +77,6 @@ One visualizes a simulated flow behind a car. The adimensionned pressure field i
 For a given shape modification, we want to predict the aerodynamic drag coefficient of vehicles. Drag is the force that opposes the movement of a vehicle as it moves; it is due to the friction of fluid particles in the air. The coefficient Cx is commonly used in the automotive industry for performance and consumption benefits.
 My contribution was the study of dimensionality reduction techniques for obtaining a reduced space when exploiting CFD data and help to synthesis a linear algebra based solution involving optimal transport.
 
-* [read thesis](rapport_de_stage_renault.pdf){:target="_blank"}
+* [read my thesis](rapport_de_stage_renault.pdf){:target="_blank"}
 
-* [read slides](Presentation_stage_Renault.pdf){:target="_blank"}
+* [read my defense slides](Presentation_stage_Renault.pdf){:target="_blank"}
