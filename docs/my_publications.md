@@ -2,7 +2,7 @@
 icon: lucide/book
 ---
 # List of publications
-* On review: [Diversity Search for Automated Discovery and Mapping of Program Interferences on a Multicore Processor, Ludovic Matar, Clement Moulin-Frier, Arthur Macdonald, Christophe Marabotto, Eric Jenn, Pierre Yves-Oudeyer, 2026](last_article.pdf)
+* On review: [Diversity Search for Automated Discovery and Mapping of Program Interferences on a Multicore Processor, Ludovic Matar, Clement Moulin-Frier, Arthur Macdonald, Christophe Marabotto, Eric Jenn, Pierre Yves-Oudeyer, 2026](preprint.pdf)
 
 * [Application of curiosity driven exploration methods for hardware interference identification Ludovic Matar, Clement Moulin-Frier, Pierre-Yves Oudeyer](https://arxiv.org/abs/2609.08729), 2026
 
