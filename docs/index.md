@@ -5,7 +5,7 @@ icon: lucide/rocket
 I graduated from an MSc in applied mathematics specialized in statistics, probability and computer science (2022), and also, from an MSc in fluid mechanics (2024).
 
 I was previously working as a research and development machine learning engineer in [Flowers AI & CogSci Lab](https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science) at the French National Institute for Research in Digital Science and Technology (Inria).
-I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and informatics, and that favor healthcare, climate or the development of sustainable technologies.
+I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and/or fluid mechanics, and that favor healthcare, climate or the development of sustainable technologies.
 
 Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
@@ -31,8 +31,8 @@ I developed a diversity-search method to explore a simulated embedded architectu
 Consequently, diversity-search could successfully uncover the space of possible interferences and achieve broader behavioral coverage within a limited experimental budget, compared to traditional pseudo-random program generation methods. I provided guidance for identifying the components that caused them based on statistics of the database obtained from the method.
 The designed sampling distribution within the algorithm architecture called *Intrinsically goal exploration process (imgep)* allows the discovery of many more distinct interference behaviors than steady sampling distributions. On the top line, the example run illustration shows that imgep finds many more interference than every other sampling distribution.
 
-<img src="images/resource_combinations.png" alt="resource_combinations" width="200"/> |  <img src="images/stats_behaviors.png" alt="stats_behaviors_evolution" width="400"/>
- <img src="images/Coverage_time_deltas.png" alt="Coverage_time_deltas" width="200"/>  |  <img src="images/imgep.png" alt="imgep" width="400"/>
+<img src="images/resource_combinations.png" alt="resource_combinations" width="200"/>   <img src="images/stats_behaviors.png" alt="stats_behaviors_evolution" width="400"/>
+ <img src="images/Coverage_time_deltas.png" alt="Coverage_time_deltas" width="200"/>    <img src="images/imgep.png" alt="imgep" width="400"/>
 
 
 <br/>
