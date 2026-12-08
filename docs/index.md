@@ -18,7 +18,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ### Feb 2025 - Nov 2026. Flowers AI & CogSci Lab. Inria Center at the University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
 
-* [read slides](presentation_interference_project.pdf){:target="_blank"} about some of my recent approaches.
+* [read slides](presentation_interference_project.pdf){:target="_blank"} about as recent approach.
 
 * Previous work on arxiv: *[Application of curiosity driven exploration methods for hardware interference identification Ludovic Matar, Clement Moulin-Frier, Pierre-Yves Oudeyer](https://arxiv.org/abs/2609.08729)*
 
