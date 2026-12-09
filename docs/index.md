@@ -17,8 +17,9 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ## Feb 2025 - Nov 2026. R&D machine learning engineer - Flowers AI & CogSci Lab - Inria
 ### University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
+ <img src="images/Coverage_time_deltas.png" alt="Coverage_time_deltas" width="200"/>    <img src="images/imgep.png" alt="imgep" width="400"/>
 
-* [read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
+* [Read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
 * I mentored a 6 months end-of-study internship for extending the open source library [adtool](https://github.com/flowersteam/adtool). [Read slides](adtool_pres.pdf). From the 1st of April to the 30th of September 2026.
 
@@ -27,9 +28,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 * <div style="text-align: justify">I developed a diversity-search method to explore a simulated embedded architecture. It implements an agent that self-generates representations of interference as goals and infers program pairs to achieve them.
 Consequently, diversity-search could successfully uncover the space of possible interferences and achieve broader behavioral coverage within a limited experimental budget, compared to traditional pseudo-random program generation methods. I provided guidance for identifying the components that caused them based on statistics of the database obtained from the method.
 The designed sampling distribution within the algorithm architecture called *Intrinsically goal exploration process (imgep)* allows the discovery of many more distinct interference behaviors than steady sampling distributions. On the top line, the example run illustration shows that imgep finds many more interference than every other sampling distribution. </div>
-
 <img src="images/resource_combinations.png" alt="resource_combinations" width="200"/>   <img src="images/stats_behaviors.png" alt="stats_behaviors_evolution" width="400"/>
- <img src="images/Coverage_time_deltas.png" alt="Coverage_time_deltas" width="200"/>    <img src="images/imgep.png" alt="imgep" width="400"/>
 
 
 <br/>
@@ -47,9 +46,9 @@ Description: Trajectory of a high speed shadowgraphy video in the 2D latent spac
 * <div style="text-align: justify">I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis. The method built upon computer vision and a symbolic regression approach was used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics between fields such as heat flux and temperature. </div>
 * Works provided tools for the a PhD project in the Laboratory of Modeling and Simulation in Fluid Mechanics and were used to synthetize an abstract for the 12th International Conference on Multiphase flow. 
 
-* [read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
+* [Read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
 
-* [read my defense slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
+* [Read my defense slides](MatarLudovicPresentationStage.pdf){:target="_blank"}
 
 
 
@@ -70,6 +69,6 @@ One visualizes a simulated flow behind a car. The adimensionned pressure field i
 For a given shape modification, we want to predict the aerodynamic drag coefficient of vehicles. Drag is the force that opposes the movement of a vehicle as it moves; it is due to the friction of fluid particles in the air. The coefficient Cx is commonly used in the automotive industry for performance and consumption benefits.
 My contribution was the study of dimensionality reduction techniques for obtaining a reduced space when exploiting CFD data and help to synthesis a linear algebra based solution involving optimal transport.</div>
 
-* [read my thesis](rapport_de_stage_renault.pdf){:target="_blank"}
+* [Read my thesis](rapport_de_stage_renault.pdf){:target="_blank"}
 
-* [read my defense slides](Presentation_stage_Renault.pdf){:target="_blank"}
+* [Read my defense slides](Presentation_stage_Renault.pdf){:target="_blank"}
