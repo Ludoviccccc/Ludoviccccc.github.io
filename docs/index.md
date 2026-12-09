@@ -10,7 +10,7 @@ I aspire to work on inter-disciplinary research projects involving computer scie
 Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
 :fontawesome-brands-linkedin:{ .linkedin}: [linkedin.com/in/ludovicmatar](https://linkedin.com/in/ludovicmatar)
-# Work Experiences
+# Work Experience
 <h2> <img src="inria.png"
   width="50"
   style="float:left;"></h2>
@@ -46,7 +46,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network.
 
 * I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis. The method built upon computer vision and a symbolic regression approach was used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics between fields such as heat flux and temperature. 
-* Works provided tools for the a PhD project in the Laboratory of Modeling and Simulation in Fluid Mechanics (CEA) and were used to synthetize an abstract for the 12th International Conference on Multiphase flow. 
+* Works provided tools for the a PhD project in the Laboratory of Modeling and Simulation in Fluid Mechanics and were used to synthetize an abstract for the 12th International Conference on Multiphase flow. 
 
 * [read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
 

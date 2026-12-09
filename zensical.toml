@@ -11,7 +11,7 @@ site_name = "Ludovic Matar's personal page"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Introduction" = "index.md" },
+  { "Work Experience" = "index.md" },
   { "Publications" = "my_publications.md" },
   { "Education" = "my_education.md" },
   { "My interests" = "my_interests.md" },
