@@ -38,7 +38,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 <h2> <img src="cea.svg"
   width="50"
   style="float:left;"></h2>
-## March - August 2024 - Research Intern - Laboratory of Artificial Intelligence and Data Science - CEA
+## Mar 2024 - Aug 2024. Research Intern - Laboratory of Artificial Intelligence and Data Science - CEA
 ###  Saclay, France
 <img class="side-illustration side-illustration--left" src="images/boiling_crisis.png" alt="Trajectory of a shadowgraphy video in the autoencoder's two-dimensional latent space" width="1000"/>
 Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network.
@@ -58,7 +58,7 @@ Description: Trajectory of a high speed shadowgraphy video in the 2D latent spac
 <h2> <img src="renault.png"
   width="50"
   style="float:left;"></h2>
-## May - September 2023 - Research Intern - Renault SAS 
+## May 2023 - Sep 2023. Research Intern - Renault SAS 
 ###  Guyancourt, France
 <img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
 <img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="300"/>
