@@ -15,7 +15,6 @@ nav = [
   { "Publications" = "my_publications.md" },
   { "Education" = "my_education.md" },
   { "My interests" = "my_interests.md" },
-  { "My projects" = "my_projects.md" },
 ]
 
 extra_css = ["stylesheets/extra.css"]

@@ -4,7 +4,7 @@ icon: lucide/rocket
 # Introduction
 I graduated from an MSc in applied mathematics specialized in statistics, probability and computer science (2022), and also, from an MSc in fluid mechanics (2024).
 
-<div style="text-align: justify">I was previously working as a research and development machine learning engineer in <a href="https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science">Flowers AI & CogSci Lab</a> at the French National Institute for Research in Digital Science and Technology (Inria).
+<div style="text-align: justify">I was previously working as a research and development machine learning engineer in <a href="https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science">Flowers AI & CogSci Lab</a> at <a href="https://www.inria.fr/en/inria-centre-university-bordeaux">Inria</a>.
 I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and/or fluid mechanics, and that favor healthcare, climate or the development of sustainable technologies.</div>
 
 Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
