@@ -17,7 +17,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ## Feb 2025 - Nov 2026. R&D machine learning engineer - Flowers AI & CogSci Lab - Inria
 ### University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
- <img src="images/Coverage_time_deltas.png" alt="Coverage_time_deltas" width="200"/>    <img src="images/imgep.png" alt="imgep" width="400"/>
+ <img src="images/inria_illustration.png" alt="Coverage_time_deltas" width="1000"/>
 
 * [Read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
@@ -61,9 +61,9 @@ Description: Trajectory of a high speed shadowgraphy video in the 2D latent spac
 ## May 2023 - Sep 2023. Research Intern - Renault SAS 
 ###  Guyancourt, France
 <img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
-<img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="300"/>
+<img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="400"/>
 
-One visualizes a simulated flow behind a car. The adimensionned pressure field is approximated by the first mode of a Proper orthogonal decomposition.
+Simulated flow aroud a car. On the left-hand side, the adimensionned pressure field is approximated by the first mode of a proper orthogonal decomposition.
 
 * <div style="text-align: justify">Model reduction is a highly discussed topic in the industry. The research internship proposed to develop statistical methods for predicting Cx, in order to simplify calculations. It is a matter of obtaining simpler predictive algorithms, which are less time-consuming and sometimes more robust.
 For a given shape modification, we want to predict the aerodynamic drag coefficient of vehicles. Drag is the force that opposes the movement of a vehicle as it moves; it is due to the friction of fluid particles in the air. The coefficient Cx is commonly used in the automotive industry for performance and consumption benefits.
