@@ -17,7 +17,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 ## Feb 2025 - Nov 2026. R&D machine learning engineer - Flowers AI & CogSci Lab - Inria
 ### University of Bordeaux, France
 * I developed machine learning models based on diversity search algorithms to identify causes of interference occurring in simulated multi-core embedded architectures. 
- <img src="images/inria_illustration.png" alt="Coverage_time_deltas" width="1000"/>
+ <img src="images/inria_illustration.png" alt="Coverage_time_deltas" width="800"/>
 
 * [Read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
@@ -61,7 +61,7 @@ Description: Trajectory of a high speed shadowgraphy video in the 2D latent spac
 ## May 2023 - Sep 2023. Research Intern - Renault SAS 
 ###  Guyancourt, France
 <img class="side-illustration side-illustration--left" src="images/Back_field.png" alt="Pressure field behind a simulated car" width="250"/>
-<img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="400"/>
+<img class="side-illustration side-illustration--left" src="images/Profile_fields.png" alt="Simulated pressure profile around a car" width="350"/>
 
 Simulated flow aroud a car. On the left-hand side, the adimensionned pressure field is approximated by the first mode of a proper orthogonal decomposition.
 
