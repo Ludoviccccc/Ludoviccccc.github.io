@@ -21,7 +21,7 @@ Contact: [ludovic.matar@yahoo.com](mailto:ludovic.matar@yahoo.com).
 
 * [Read slides](presentation_interference_project.pdf){:target="_blank"} about a recent approach.
 
-* I mentored a 6 months end-of-study internship for extending the open source library [adtool](https://github.com/flowersteam/adtool). [Read slides](adtool_pres.pdf). From the 1st of April to the 30th of September 2026.
+* I mentored a 6 months end-of-study [internship](adtool_pres.pdf) (Apr-Sep 2026) for extending the open source library [adtool](https://github.com/flowersteam/adtool). 
 
 
 * <div style="text-align: justify">My research activity allowed me to work on algorithms for exploring complex system behaviors, and more precisely, on how to build maps from outcomes to causes. For context, in critical real-time systems, the shift to multi-core architectures introduces complexities known as inter-core interference. Sources of interference are hard to predict, as their occurrence depends on input programs, and  arises from complex non-linear interactions between a large number of components that cannot be predicted. </div>
