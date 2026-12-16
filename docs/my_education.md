@@ -2,10 +2,13 @@
 icon: lucide/graduation-cap
 ---
 
-* 2023 – 2024 Sorbonne Université. Master’s Degree – Modeling and Simulation in Hydrodynamics (M2 MSH, with honors.)
-* 2021 – 2022 Université Paris Cité. Master’s Degree – Random Modeling & Data Science (M2 MO)
-* 2020 – 2021 Université Paris 1 Panthéon-Sorbonne. First year of master’s Degree – Mathematics Applied to Economics & Finance (M1 MAEF, with honors.)
-* 2017 – 2020 Université Paris-Saclay. Bachelor’s Degree - Mathematics (L3 MINT, with honors.)
+* <b/>Master’s Degree - Modeling and Simulation in Hydrodynamics (2023 – 2024) </b> <br/> Sorbonne University's Faculty of Science & Engineering. 
+* <b/>Master’s Degree – Random Modeling & Data Science (2021 – 2022)</b><br/>
+Université Paris Cité
+* <b/>First year of master’s Degree – Mathematics Applied to Economics & Finance (2020 – 2021)</b>
+Université Paris 1 Panthéon-Sorbonne
+* <b/>Bachelor’s Degree of Mathematics (2017 – 2020)</b> <br/>
+Université Paris-Saclay
 
 <br/>
 [read my CV](Matar_Ludovic_CV.pdf){:target="_blank"}
