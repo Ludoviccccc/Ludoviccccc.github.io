@@ -1,7 +1,7 @@
 ---
 icon: lucide/rocket
 ---
-# Introduction
+# About me
 
 <div style="text-align: justify">I was previously working as a research and development machine learning engineer in <a href="https://www.inria.fr/en/flowers-ai-humans-curiosity-learning-cognitive-science">Flowers AI & CogSci Lab</a> at <a href="https://www.inria.fr/en/inria-centre-university-bordeaux">Inria</a>.
 I aspire to work on inter-disciplinary research projects involving computer science, applied mathematics and/or fluid mechanics, and that favor healthcare, climate or the development of sustainable technologies.</div>
