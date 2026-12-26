@@ -42,7 +42,7 @@ The designed sampling distribution within the algorithm architecture called *Int
 <img class="side-illustration side-illustration--left" src="images/boiling_crisis.png" alt="Trajectory of a shadowgraphy video in the autoencoder's two-dimensional latent space" width="1000"/>
 Description: Trajectory of a high speed shadowgraphy video in the 2D latent space of the autoencoder network.
 
-* <div style="text-align: justify">I developed machine learning models to characterize inherent mechanisms of heat exchange until the boiling crisis. The method built upon computer vision and a symbolic regression approach was used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics between fields such as heat flux and temperature. </div>
+* <div style="text-align: justify">I developed machine learning models to characterize inherent mechanisms of heat exchange leading to boiling crisis. The method built upon computer vision and a symbolic regression approach was used on infrared videos to extract latent space systems of differential equations capturing relevant dynamics between fields such as heat flux and temperature. </div>
 * Works provided tools for the a PhD project in the Laboratory of Modeling and Simulation in Fluid Mechanics and were used to synthetize an abstract for the 12th International Conference on Multiphase flow. 
 
 * [Read my master's thesis](MatarLudovicRapportDeStageCEA.pdf){:target="_blank"}
